@@ -14,7 +14,7 @@ urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.1127,0.3701,0.1006,0.1196
 e3
 urn:cite2:hmt:e3bifolio.v1:E3_130v_131r@0.1218,0.3300,0.1086,0.1727
 
-#Alpha versus Epsilon ἐπώμ
+# Alpha versus Epsilon ἐπώμ
 msB
 urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.6225,0.5412,0.02413,0.02299
 e3
