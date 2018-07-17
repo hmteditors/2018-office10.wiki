@@ -1,6 +1,6 @@
 ## Double Graves
-msB: urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.1127,0.3701,0.1006,0.1196
-e3: urn:cite2:hmt:e3bifolio.v1:E3_130v_131r@0.1218,0.3300,0.1086,0.1727
+msB: [msB scholion](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.1127,0.3701,0.1006,0.1196)
+e3: [e3 scholion](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_130v_131r@0.1218,0.3300,0.1086,0.1727)
 
 ## Newer Hand Asterisk
 msB: urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.2161,0.4530,0.01013,0.01455 and urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.1306,0.7809,0.01640,0.02182
@@ -17,5 +17,4 @@ msB: urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.2798,0.4786,0.04053,0.02531
 ## All of the High Stops
 
 ## 
-
 
