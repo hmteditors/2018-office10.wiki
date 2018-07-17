@@ -19,3 +19,6 @@ msB
 urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.6225,0.5412,0.02413,0.02299
 e3
 urn:cite2:hmt:e3bifolio.v1:E3_130v_131r@0.6033,0.6111,0.02892,0.02619
+
+# Sassy Scholion
+urn:cite2:hmt:e3bifolio.v1:E3_130v_131r@0.4960,0.7720,0.3340,0.04047
