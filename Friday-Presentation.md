@@ -22,5 +22,5 @@
  - translation
  - ![:(](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.1100,0.1624,0.3384,0.04452)
 #### 136r_2 saying : 
- -translation 
+ - translation 
  - ![:(](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.5037,0.1530,0.2008,0.02299)
