@@ -5,7 +5,7 @@
 
 ## Exegetical Scholion 
 ##### 10.135v_3 saying : 
-![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.1107,0.2444,0.09783,0.08554)
+<img>http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.1107,0.2444,0.09783,0.08554</img>
 ##### 10.135v_4 saying : 
 ![alt text](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_135v_136r@0.1091,0.3672,0.1028,0.1231)
 ##### 10.136r_4 saying : 
